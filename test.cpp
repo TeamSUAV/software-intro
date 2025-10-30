@@ -18,6 +18,9 @@ int main() {
     std::string name;
     int number;
 
+    // Change
+    int a = 0;
+
     // Ask for user's name
     std::cout << "Enter your name: ";
     std::getline(std::cin, name);
